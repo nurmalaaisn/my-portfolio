@@ -59,7 +59,7 @@ const quickPhrases = [
 ];
 
 // Ganti dengan email asli sebelum deploy
-const EMAIL_ADDRESS = "nurmala@example.com";
+const EMAIL_ADDRESS = "nurmalaaisn@gmail.com";
 const MAPS_URL =
   "https://www.google.com/maps/search/?api=1&query=Malang,+Jawa+Timur,+Indonesia";
 
