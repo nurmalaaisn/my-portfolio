@@ -1,4 +1,4 @@
-git status"use client";
+"use client";
 
 import type { ReactNode } from "react";
 import { motion } from "framer-motion";
